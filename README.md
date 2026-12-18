@@ -57,5 +57,7 @@ I am still learning Flutter, so I used AI to help me understand how the differen
 
 - Created the Flutter project and organized its folders and files.
 - Planned the interface based on the assignment requirements and created the Todo model.
+- Used Provider to manage task data and SharedPreferences to save tasks on the device.
+- Set up GoRouter to navigate between screens.
 - Built the app features and set up the GitHub repository.
 - Ran and tested the app, fixed development errors, and recorded a demo video showing the app starting and its main features.
