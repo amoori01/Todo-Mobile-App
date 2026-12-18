@@ -53,7 +53,7 @@ I used ChatGPT as an AI learning and development assistant while building this a
 
 I am still learning Flutter, so I used AI to help me understand how the different parts of the app work and to get suggestions while developing. My goal was to learn and adapt the suggestions, rather than simply copy code.
 
-### Development Work
+### What I Implemented
 
 - Created the Flutter project and organized its folders and files.
 - Planned the interface based on the assignment requirements and created the Todo model.
